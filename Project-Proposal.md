@@ -86,3 +86,40 @@ This project can help it’s user in the time of crisis. Here are some applicati
 | **Prediction** | Python | Building ML model | R   | Widely used for ML. |
 
 ***
+# Weekly Plan
+
+![Weekly Plan](https://i.ibb.co.com/4ZbhNnJ/Modern-Colorful-Social-Media-Marketing-Plan-Gantt-Chart-Graph.png)
+
+***
+# Projected Plan
+
+![Projected Plan](https://i.ibb.co.com/Jjk7Bt9/Flood-Guard-V2-Activity-Flow.png)
+***
+# Conclusion
+
+Bangladesh often faces severe floods, making it essential to have a strong and flexible system for predicting and managing these disasters. Flood Guard aims to be that solution, providing a complete platform tailored to the specific challenges in Bangladesh. This easy-to-use system will help both communities and rescue teams prepare for and respond to floods more effectively. With AI-driven flood predictions, real-time data analysis, and clear ways to communicate, Flood Guard hopes to lessen the harmful effects of floods on people, buildings, and livelihoods. The project will give communities the information they need to get ready for potential floods while also guiding victims to safe places and necessary resources during emergencies. By using technology and encouraging teamwork between rescue teams and citizens, Flood Guard could change how floods are managed in Bangladesh. This project reflects the strong spirit of the Bangladeshi people, who continuously work toward a safer and more resilient future, even in tough times. We believe that Flood Guard will be crucial in protecting lives and easing the pain caused by floods in Bangladesh.
+
+***
+
+# Contribution
+
+| **Member** | **Contribution** |
+| --- | --- |
+| Aritra Islam Saswato | Abstract, Introduction, Conclusion, Projected Plan |
+| Sabbir Hossain | Motivation, Aim, Application, Projected Timeline |
+| Md. Misbah Khan | Literature review, Reference, Tools Used, Projected Plan |
+
+***
+# Reference
+
+\[1\] FAO, "AQUASTAT Transboundary River Basins – Ganges-Brahmaputra-Meghna River Basin," Food and Agriculture Organization of the United Nations, Rome, Italy, 2011. Available: <https://openknowledge.fao.org/server/api/core/bitstreams/0b663060-87be-4338-9248-58cb9a2bfd8a/content>. Accessed: Sep. 20, 2024.
+
+\[2\] M. H. Rahman, "Flood Management in Bangladesh," Available: <https://www.narbo.jp/data/01_events/materials/gm02_2_2_07pa.pdf>. Accessed: Sep. 20, 2024.
+
+\[3\] N. Gauhar, S. Das, and K. S. Moury, "Prediction of Flood in Bangladesh using k-Nearest Neighbors Algorithm," 2021 2nd International Conference on Robotics, Electrical and Signal Processing Techniques (ICREST), Dhaka, Bangladesh, 2021, pp. 357-361. Available: <https://doi.org/10.1109/ICREST51555.2021.9331199>. Accessed: Sep. 17, 2024.
+
+\[4\] R. Chowdhury and N. Ward, "Seasonal flooding in Bangladesh - Variability and predictability," Hydrological Processes, vol. 21, pp. 335-347, 2007. Available: <https://doi.org/10.1002/hyp.6236>. Accessed: Sep. 17, 2024.
+
+\[5\] R. R. Rudra and S. K. Sarkar, "Artificial neural network for flood susceptibility mapping in Bangladesh," Heliyon, 2023. Available: <https://doi.org/10.1016/j.heliyon.2023.e16459>. Accessed: Sep. 20, 2024.
+
+\[6\] Y. Matias, "How we are using AI for reliable flood forecasting at a global scale," Mar. 20, 2024. Available: <https://blog.google/technology/ai/google-ai-global-flood-forecasting/>. Accessed: Sep. 20, 2024.
