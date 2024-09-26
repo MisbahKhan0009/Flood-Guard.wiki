@@ -2,7 +2,7 @@
 
 ***
 
-**Team Machine Minds**
+## Team **Machine Minds**
 # Team members
 
 | Name | ID  |
