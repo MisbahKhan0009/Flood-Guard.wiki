@@ -2,8 +2,8 @@
 
 ***
 
-## Team **Machine Minds**
-# Team members
+#Team **Machine Minds**
+## Team members
 
 | Name | ID  |
 | --- | --- |
